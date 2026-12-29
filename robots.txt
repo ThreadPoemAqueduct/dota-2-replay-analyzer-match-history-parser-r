@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://threadpoemaqueduct.github.io/dota-2-replay-analyzer-match-history-parser-r/sitemap.xml
